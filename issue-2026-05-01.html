@@ -1,0 +1,1450 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>NYC Heat Index — May 2026</title>
+  <style>
+    :root {
+      --bg: #f6f6f6;
+      --card: #ffffff;
+      --text: #111;
+      --muted: #666;
+      --border: #e9e9e9;
+      --shadow: 0 1px 0 rgba(0,0,0,0.03);
+      --radius: 16px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 28px 16px 52px;
+    }
+
+    .top {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin: 0 0 6px;
+      letter-spacing: 0.2px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: #555;
+      margin: 0;
+      line-height: 1.35;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 760px) {
+      .top { flex-direction: column; align-items: flex-start; }
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+    }
+
+    .card.noimg .pad { padding-top: 16px; }
+
+    .img {
+      width: 100%;
+      height: 190px;
+      background: #eee;
+      object-fit: cover;
+      display: block;
+    }
+
+    .pad {
+      padding: 14px 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .name {
+      font-size: 16px;
+      font-weight: 750;
+      margin: 0;
+      line-height: 1.15;
+    }
+
+    .score {
+      font-size: 12px;
+      border: 1px solid #e6e6e6;
+      border-radius: 999px;
+      padding: 2px 10px;
+      color: #111;
+      background: #fafafa;
+      white-space: nowrap;
+    }
+
+    .tags {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.35;
+    }
+
+    .why {
+      font-size: 13px;
+      line-height: 1.4;
+      margin: 0;
+      color: #222;
+    }
+
+    .tip {
+      font-size: 12px;
+      margin: 0;
+      color: #333;
+      line-height: 1.35;
+    }
+
+    .btns {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: auto;
+      padding-top: 2px;
+    }
+
+    .btn {
+      display: inline-block;
+      font-size: 12px;
+      padding: 9px 11px;
+      border-radius: 11px;
+      border: 1px solid #e6e6e6;
+      text-decoration: none;
+      color: #111;
+      background: #fff;
+    }
+
+    .btn.primary {
+      background: #111;
+      color: #fff;
+      border-color: #111;
+    }
+
+    .sources {
+      margin-top: 18px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    a { color: inherit; }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>NYC Heat Index — May 2026</h1>
+        <p class="meta">Period: May 2026 · Generated: 2026-05-01 11:03 EDT</p>
+      </div>
+    </div>
+
+    <div class="grid">
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2026/04/Nandu-curry.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400" alt="Kidilum">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">1. Kidilum</p>
+            <span class="score">Heat 60</span>
+          </div>
+
+          <p class="tags">
+            Flatiron District
+            
+             · Eater, Resy
+          </p>
+
+          
+            <p class="why">From the moment your first dish is served — a complimentary amuse-bouche of podi idly, with warming coconut chutney — you know instantly your meal at Kidilum is going to be fantastic. Indeed, what chef and partner Vinu Raveendran has created at Kidilum lives up to its name (Malayalam for “beyond awesome”), with every dish in ideal balance when it comes to the rich textures and flavors delivered. Take, for example, the showstopping iracchi pathiri, which is presented to you using a sculpture of tree branches; the fried rice cakes complement the satisfying beef pepper fry while a thin layer of glittering aspic adds yet another layer of depth. Or there’s the kaljani, a seemingly simple preparation of expertly cooked barramundi with an alleppey fish curry and raw mango that’ll have you wanting to lick the bowl clean. Cocktails are equally impressive, whether you opt for the Kaapi, a hybrid of an espresso martini and an Irish coffee with a touch of banana, or the spice of the zero-proof Chakotra, made with grapefruit, jalapeño brine, and chile. And don’t forget an order of the ilaneer payasam, which combines light-as-air coconut meringue with toasted coconut ice cream.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/kidilum?venueId=95134">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.ny.eater.com/wp-content/uploads/sites/6/2026/01/dish2.jpg?quality=90&strip=all&crop=0.0052620500947143%2C0%2C99.989475899811%2C100&w=2400" alt="Odo East Village">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">2. Odo East Village</p>
+            <span class="score">Heat 60</span>
+          </div>
+
+          <p class="tags">
+            East Village
+            
+             · Eater, Resy
+          </p>
+
+          
+            <p class="why">The old Minca Ramen space in Alphabet City is now home to chef Hiroki Odo’s latest endeavor, bringing the best of kaiseki cuisine — precision and creativity — together with the best of izakayas — bold flavors and a lack of pretense. All said and done, it’s a delight. You can tell the level of craft and care that Odo and his team put into every small dish on the menu, which is categorized by the various cooking styles and preparations that define kaiseki. Simmered tofu in a katsuo broth is topped with generous portions of creamy uni from Hokkaido. Tender pieces of fried chicken crackle with a crust made from rice crackers, paired with a refreshing dill-infused mayonnaise. An unassuming starter of, of all things, cream cheese, takes on another dimension thanks to white miso and wasabi. Fusing these Japanese dining styles together so seamlessly is no easy feat, but Odo manages to do it, and does it so well, we can’t wait to go back to try more.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/odo-east-village?venueId=94758">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2026/01/deans.webp?quality=90&strip=all&crop=0%2C16.457023060797%2C100%2C67.085953878407&w=2400" alt="Dean’s">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">3. Dean’s</p>
+            <span class="score">Heat 60</span>
+          </div>
+
+          <p class="tags">
+            SoHo
+            
+             · Eater, Resy
+          </p>
+
+          
+            <p class="why">With the exception of the excellent Dame and Lord’s , British fare isn’t relatively easy to come by in New York, and Dean’s , the newest collaboration between King and Jupiter’s Jess Shadbolt and Annie Shi , aims to change that — and that they do. The food hews toward tradition but it’s not a carbon copy of what you’d find from your local pub in the U.K. Crisp pork scratchings dusted with five spice and cumin crackle and shatter. A curried coronation salad omits the requisite chicken, but maintains the dish’ essence. An off-menu stargazy pie comes with a pair of fish eyes and a fish tail popping up above the buttery pastry that gives way to a cozy, creamy blend of mackerel, cod, hake, and potatoes underneath. Do not sleep on the cold roast beef, a take on a proper ploughman’s lunch, paired with horseradish cream, pickled walnuts, and an earthy Montgomery cheddar. Nor should you overlook crab with housemade crumpets. There’s plenty of Guinness to go around, but of course the wine list, overseen by Shi (who also owns Lei ) is an ideal move, too.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/deans?venueId=95113">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2026/03/Oresh_Dry-Aged-Hamachi-1.jpg?quality=90&strip=all&crop=0%2C25.016666666667%2C100%2C49.966666666667&w=2400" alt="Or’esh">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">4. Or’esh</p>
+            <span class="score">Heat 32</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">The sibling to the impossible-to-book Corner Store and the Eighty Six from Eugene Remm and Tilman Fertitto of Catch Hospitality is Or’esh . This Eastern Mediterranean restaurant, which opened in February, features wood-fired entrees from chef Nadav Greenberg, who’s cooking up Jerusalem bagels, chicken liver cigars, a spicy spinach gomiti, and shrimp spaghetti. Fish ranges from a butterflied dorade to red snapper. The meat selections start with a 77-layer wagyu New York Strip.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Brutal — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://www.oresh.com/">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Lysée">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">5. Lysée</p>
+            <span class="score">Heat 25</span>
+          </div>
+
+          <p class="tags">
+            Gramercy Park
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Given New Yorkers’ enduring obsession with baked goods and hype bakeries, we’d be remiss not to remind you about one of the city’s loveliest patisseries — the gallery-like Lysée from acclaimed pastry chef Eunji Lee. Here, French technique melds beautifully with Korean ingredients and New York tastes and, best of all, you can make a reservation to enjoy it all. Lysée offers everything from weekend brunch and the ability to choose your sweets à la carte to a signature menu and a new weekly tasting menu that’s only offered on Thursday nights for 16 lucky guests.Greatest hits here include the trompe l’oeil corn dessert and the exquisitely layered kouign amann. If you pay a visit, do know you can’t go wrong with whatever you order, but the shortbread cookies, signature lysée mousse cake, and the V.I.C. (that’s very important chocolate cake, to you) are particularly special, and important. Pro tip: Purchase a box (or two) of the K.A. Rusk to take home with you — you won’t regret it.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/lysee?venueId=64549">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Popina NYC">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">6. Popina NYC</p>
+            <span class="score">Heat 25</span>
+          </div>
+
+          <p class="tags">
+            Cobble Hill
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">There’s so much to love about this Brooklyn charmer — now celebrating its ninth year in business — that it’s difficult to know where to start. There’s the signature hot chicken Milanese, served simply with gem lettuce and ranch dressing, and fried to crisp perfection. There’s the silky pappardelle, accented with shishito peppers and ham hocks, that’s filling and comforting, but singular, too. There’s the lovely backyard that, in warmer months, is one of the most idyllic in the city. There’s the Monday through Thursday happy hour with $15 pastas ($10 for kiddos), and $10 Negronis and glasses of house wine. And then of course, there’s the wine list, arguably one of the city’s best, both in terms of its depth and value, thanks to owner James O’Brien. Where else will you find deep cuts of Burgundy priced for under $100? In short, there’s so much to love about Popina, and you owe it to yourself to pay a visit. Pro tip: There are no corkage fees on Wednesdays, too.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/popina-nyc?venueId=1340">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Uncle Ray’s Chicken Rice">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">7. Uncle Ray’s Chicken Rice</p>
+            <span class="score">Heat 25</span>
+          </div>
+
+          <p class="tags">
+            Hell's Kitchen
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Roast chicken is seeing its stock rise once again, but allow us to direct your attention to yet another exceptional way to enjoy our favorite fowl: poached Hainanese chicken rice. Seemingly simple in its presentation, yet complex in its depth of flavors and textures, it’s got everything you could want: delicately poached chicken, comforting scoops of gingery rice that’s been cooked in chicken broth, a cup of hot broth with bits of daikon, and some slices of cucumber for good measure. It’s a complete and completely satisfying meal, and it’s arguable that no one else in the city does it as well as Uncle Ray’s . Here, the chicken is as smooth and silky as they come, and the rice, boosted by the broth, is the perfect foil for it. Sipping on the broth in between bites makes the experience even better. And so is ordering from the rest of the menu, which includes an excellent roasted Hainanese chicken, comforting claypot seafood porridge, and sweet-salty char siu.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Tock: look for ticketed times, cancellations, and last-minute releases.</p>
+
+          <div class="btns">
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="ARIARI">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">8. ARIARI</p>
+            <span class="score">Heat 25</span>
+          </div>
+
+          <p class="tags">
+            East Village
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">As we move into a somewhat still chilly spring after a particularly brutal winter, there’s no better balm than a bubbling cauldron of soup or stew, and Ariari more than delivers on this front — and many others. The Busan-focused menu includes your choice of spicy fish stew with chewy sujebi or hap-cheon pork soup, both of which are deeply restorative and filling. To round it all out, they’ve got everything from fresh mak-hwe (thinly sliced fish) and DIY gimbap to their signature, supremely savory dolsot al-bap, a hot stone bibimbap topped with flying fish roe, shellfish paste, and sea urchin cream. Do give the new crab bibim-myeon noodles, tossed with shrimp, baby octopus, tofu, and vegetables, a try, too. You’ll be sure to leave feeling warm and satisfied.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/ariari?venueId=65520">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2025/11/wildcherry.webp?quality=90&strip=all&crop=0.52083333333334%2C0%2C98.958333333333%2C100&w=2400" alt="Wild Cherry">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">9. Wild Cherry</p>
+            <span class="score">Heat 25</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">The duo behind Tribeca’s Frenchette and Upper West Side revival Le Veau d’Or , chefs Riad Nasr and Lee Hanson, teamed up with indie film studio A24 ( Moonlight , Past Lives ) to create the buzziest downtown restaurant in October 2025. Attached to the reopened West Village Cherry Lane Theatre , every seat at Wild Cherry is a good one, even the tiny horseshoe bar, so you’ll have a high chance of celebrity-spotting from the likes of Bradley Cooper and Sabrina Carpenter while enjoying a varied menu ranging from frogs legs Kiev to standbys like an excellent cheeseburger.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://www.wildcherrynyc.com/">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2026/04/SobaUlala72-Yakumi-Yasai-Soba.jpg?quality=90&strip=all&crop=0%2C0.023052097740894%2C100%2C99.953895804518&w=2400" alt="Soba Ulala by Hirohisa">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">10. Soba Ulala by Hirohisa</p>
+            <span class="score">Heat 25</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">As chef Hirohisa Hayashi plans on relocating his namesake restaurant from its original space, he has opened his a la carte soba restaurant, Soba Ulala . With noodles made on the premises, soba is available with hot or cold broths, topped with roasted duck breast, or with cold preparations with seasonal vegetables and herbs. Small plates and sakes are available, too.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://ny.eater.com/venue/63256/odo">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.ny.eater.com/wp-content/uploads/sites/6/2025/12/IMG_7185.jpg?quality=90&strip=all&crop=0%2C22.412489892539%2C100%2C50&w=2400" alt="Bistrot Ha">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">11. Bistrot Ha</p>
+            <span class="score">Heat 25</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">One of NYC’s hottest restaurants is Lower East Side phenom Ha’s Snack Bar, and the team has expanded with a new, larger restaurant nearby in December. The menu still focuses on French Vietnamese dishes, but it’s more expansive, thanks to the legit kitchen. Find fried yuba stuffed with crab, a jazzed-up steak frites, curried lobster, and sweetbreads vol au vent. Reservations are already going fast.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://www.instagram.com/has_dac_biet/">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Bar Bête">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">12. Bar Bête</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Carroll Gardens
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">If there is such a thing as a near-perfect bistro in New York, Bar Bête might just be it. The Carroll Gardens spot is just cozy enough, and its kitchen consistently delivers some of the best French Canadian fare you can find south of the U.S.-Canada border. It’s a perennial favorite for pitch-perfect food and drink (especially the wine ), but especially so when you want nothing more than an order of their chicken liver parfait, leek vinaigrette, tuna toast, and duck fat potatoes with a golden aioli. Oh, and definitely don’t forego a generous slice of the yellow cake, where the ratio of cake to salted dark chocolate frosting is nearly equal.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/bar-bete?venueId=8475">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Kelang">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">13. Kelang</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Greenpoint
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Here’s a willful departure from most of the city’s other Malaysian restaurants: a deeply personal effort from the same family behind Sunset Park’s critically acclaimed Hainan Chicken House . While you will find a stellar Hainanese poached chicken on the menu, the rest of the bill of fare isn’t afraid to play fast and loose with Malaysian standards. Rendang made with oxtails displays Caribbean influences. Flaky roti paratha sits atop a bed of red lentil dahl. Ravioli gets stuffed with lime leaf ricotta, nestled in a plate of brodo. You get the picture. All of it is the result of chef and owner Chris Low, who dreamt up these dishes while slowly assuming more of a prominent role in his father’s chicken restaurant. Kelang itself is a true family affair, with the entire Low family pitching in to make it a reality, and it’s a difference you can taste.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/kelang?venueId=94673">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="S&P Lunch">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">14. S&P Lunch</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Flatiron
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Rejoice! Although the name suggests otherwise, S&P Lunch is now open for (early) dinner — at least until 8 p.m. — on the daily. And while you can (and probably should) get an order of their famed tuna melt or chopped olives and cream cheese sandwiches, you should know that they’ve got dinner specials that are not to be missed, too. We’re talking a towering shrimp cocktail sandwich; latke-crusted mozzarella sticks (aka “latkarella sticks”); and an aptly named “big burger,” just to name a few. As always, S&P delivers when it comes to serving deeply satisfying comfort fare, and we can think of nothing sweeter than pulling up to the counter and grabbing a seat, whether it’s 8 a.m. or 6 p.m.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Mắm">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">15. Mắm</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Lower East Side
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Chefs and owners Jerald and Nhung Dao Head continue to serve some of the most heartfelt Vietnamese cooking in the city, and we can’t think of a better way to spend a spring day (or night) than gathered with friends, sharing everything on the menu. Their bún dau mam tôm is one of the city’s essential dishes: a bountiful platter of grilled pork intestines, housemade blood sausage, sticky rice sausage, and tofu, along with fresh herbs and rice vermicelli, all to be dipped in a pungent fermented shrimp paste. (They also have an entirely vegan version.) Whatever you do, don’t skip the housemade tofu. You also don’t want to miss out on their newest endeavor, Phê , located on the same block, with Vietnamese coffee service and bánh mì, both classic and deconstructed. It’s in soft opening now, but do pay attention to when they open more fully. And for the full Mắm experience, finish things off with a glass of wine and some kem ngô ice cream from Lai Rai .</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/mam?venueId=80206">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Haenyeo">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">16. Haenyeo</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Park Slope
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Haenyeo chef-owner Jenny Kwak’s brilliance is still perfectly captured in one signature dish: the cheesy, melty, ddukboki fundido , a mainstay on the menu since the restaurant first opened in 2018. It’s a beautiful and utterly delicious mashup of Mexican and Korean flavors and culinary traditions: crisp chorizo and melty Oaxacan cheese, chewy Korean rice cakes, and sweet, spicy gochujang and gochugaru. The rest of the menu at Haenyeo is equally stellar, with a variety of both traditional and not-so-traditional Korean dishes that celebrate Korean homestyle cooking. It’s the kind of place that invites you to come back again and again, whether you’re there to celebrate something special or simply just grabbing dinner in the neighborhood. Pro tip: Don’t sleep on the sugar-dusted beignets if you know what’s good for you.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/haenyeo?venueId=4951">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/assets/resy-confidant.jpg" alt="Confidant">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">17. Confidant</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Brooklyn Heights
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Now that Confidant has made the move north from Industry City to Brooklyn Heights, it’s a bit easier to enjoy the charms of this ideal neighborhood restaurant — the kind of spot that lends itself to every and any occasion with ease and aplomb. The menu is chock full of crowd pleasers and showstoppers, including that delectable, towering prawn pot pie, and comforting pastas like spicy mezze rigatoni or buttery spaghetti al funghi. Our favorite dish on the menu? That would be the whipped trout mousse, artfully placed atop triangles of sourdough, dotted with pearls of smoked trout roe. The wine list is worth perusing, too, but you should know they also have a great variety of zero-proof cocktails, including an exceptional Casal Highball. Pro tip: If you can grab a seat at the chef’s counter, go for it; it’s the perfect perch to take in the sight of all those steamy pot pies.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/confidant?venueId=94838">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Balera">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">18. Balera</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Williamsburg
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Like many restaurants around town, Balera’s cuisine is “coastal Italian” but here it’s executed with both precision and well, fun, that somehow — magically — gives more of a homestyle feel. Take, for example, the fritto misto, with its exceptionally light, airy batter, from requisite shrimp and calamari to thin slices of red onion and sage leaves, as well as juicy chunks of pineapple. The montanarina, a fried disc of pizza dough, is a perfect canvas for bright tomato sauce, basil, and cheese. The cappelletti alle 3P is expertly crafted, with a creamy Parmigiano Reggiano sauce that complements the rich meat filling inside. Then, of course, there’s the pizza. Balera’s Roman-style pizzas, rolled out by using a mattarello as opposed to being stretched out by hand, are a standout, thanks to their thin, almost croissant-like texture — making it that much easier to indulge in more than a few slices.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/balera?venueId=95770">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Stars">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">19. Stars</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            East Village
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Stars is assuredly a wine bar, and it punctuates that in a number of ways, from the diminutive size — just 12 seats — to a walk-ins-only policy, a compact list of snacks, and an outsize list of excellent wines. But Stars also isn’t just any wine bar; it’s a wine bar from the team behind Claud and Penny , and like its predecessors, Stars knows how to deliver exactly what you want. On any given night that might mean creamy deviled eggs topped with delicate star-shaped pommes souffles, complemented by a crisp Loire chenin blanc. Or a rustic-presenting mix of marinated vegetables and chorizo, to accompany a bit of Beaujolais. Whether you opt for a quick drink or a longer interlude, you’ll never leave disappointed.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="The Dead Rabbit New York City">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">20. The Dead Rabbit New York City</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Financial District
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">The Dead Rabbit is one of the city’s most beloved bars, precisely because there’s no pretense: just expertly crafted drinks, and warm Irish hospitality. What also makes the Rabbit so special is the fact that you can just as easily grab an Irish coffee and a full Irish breakfast spread (served all day, by the way) in the Tap Room as you can escape to the Parlor Room for an intimate cocktail experience that draws on influences from Ireland and the world over. (We’re partial to the gimlet-inspired Bird’s Eye View, and the Masa Masa, a Mexican-influenced take on the classic brandy Daisy.) While the drinks are the biggest draw here, don’t sleep on the spice bag chips or the dry-aged burger with Irish cheddar. Pro tip: Do consider stopping in for brunch, when they also serve a vegetarian version of a classic Irish breakfast, plus corned beef hash eggs benedict, and boxty, potato bread pancakes topped with whipped cream and golden syrup.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/the-dead-rabbit?venueId=38660">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Cove">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">21. Cove</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Hudson Square
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Cove marks the evolution of chef Flynn McGarry’s (Gem, Gem Wine) fine-dining roots. That means his precision is balanced with whimsy, a melding of California cuisine with Northeast ingredients (many of which come from McGarry’s ownm Long Island farm) and a touch of Scandinavian influences, resulting in some of the most creative dishes you’ll find in the city today. There’s no better example of this than his take on schnitzel: It evokes the airy and crunchy layers of a perfectly fried tonkatsu, albeit composed entirely of breaded cabbage leaves stuffed with rye bread and maitake, accompanied by a tart quince mustard, hazelnuts roasted in butter, and a generous helping of cabbage salad. That same attention to care and detail extends to everything, from housemade non-alcoholic cocktails to a massive wine list curated by Paris McGarry Gil (Flynn’s older sister), and from the handsome strawberry blonde wood interiors to the sauna-esque waiting room — complete with a heating lamp — that shelters you from the breeze outside.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/cove?venueId=94252">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Peking Duck House">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">22. Peking Duck House</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Chinatown
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">Manhattan Chinatown remains a treasure trove of restaurants, both bustling and vibrant, and often with expansive menus. And BYOB stalwart Peking Duck House, in business since 1978, is still one of the city’s best Chinese spots. As the name suggests, their signature Peking duck, served tableside, is not to be missed; it is so exceptionally well roasted, with crisp skin and juicy meat, and equally enjoyed on its own or with fluffy white bao. But Peking Duck House also excels in lesser-seen specialties like braised sea cucumber with shrimp roe, shredded pork with salted cabbage, beans, and yuba, scallops with Mmàlá seasoning, and Peking-style lamb chops. While you could dine there easily by yourself or with another, we always feel like this place is best savored in the company of loved ones, with bottles of wine (of your choosing) competing for space on the lazy Susan with a spread of dishes.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/peking-duck-house?venueId=93242">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/nyc-heat-newsletter/assets/resy-wordmark.svg" alt="Makina Cafe">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">23. Makina Cafe</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            Sunnyside
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">The city’s first food truck specializing in Ethiopian and Eritrean cuisine now has a permanent home, after serving their delicious injera, tibs, shiro, misir, and gomen across the boroughs, from a commissary in Long Island City to an outpost on Governors Island for nearly a decade. Now, in a cozy, elegant space on Skillman Avenue, you’ll find all your favorite dishes, plus even more: creative cocktails made with hibiscus, cardamom, and cucumber; smoky berbere spiced prawns; and a standout version of doro wot, Ethiopia’s beloved chicken stew that gets slow braised for hours on end. Whatever you do, come hungry, and do order yourself plenty of injera — deeply fermented and bouncy — to pair with nearly everything on the menu.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/makina-cafe?venueId=89805">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://jepprimon.github.io/assets/resy-ambassadors-clubhouse-new-york.jpg" alt="Ambassadors Clubhouse New York">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">24. Ambassadors Clubhouse New York</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            NoMad
+            
+             · Resy
+          </p>
+
+          
+            <p class="why">This gilded U.K. import simply shimmers. From the moment you step inside, you really do feel as though you’ve stepped into an ambassador’s clubhouse, replete with deep mahogany bar, rich tapestries, and vivid, stately paintings. Fittingly, it has an expansive menu to match its surroundings — so much so that it can, at first, seem a bit overwhelming. Luckily, they offer feast menus, both vegetarian and non-vegetarian, that are just as advertised, with signature dishes like the Original BBQ Butter Chicken Chop and baingan ka bharta (mashed eggplant) that are not to be missed. And if you want to explore even more of the menu, do consider adding the aloo mattar satpura, an only-in-New-York specialty: a seven-layer samosa with masala peas and potato launji. Whatever you do, make sure to bring your appetite , and prepare to feast accordingly.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Use Resy: check common drop times (often mornings), enable notifications, and target bar/counter seats.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://resy.com/cities/new-york-ny/venues/ambassadors-clubhouse-new-york?venueId=94741">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Source: Resy</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2026/01/Doubleknot.webp?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400" alt="Double Knot">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">25. Double Knot</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">Michael Schulson has brought Philly’s Double Knot into the sprawling new 12,000-square-foot, bi-level restaurant to Rockefeller Center in a space that offers fishbowl views as well as private nooks in February. He’s serving up a menu of tuna tartare, dumplings, robatayaki skewers, sushi, and sashimi.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://www.doubleknotnyc.com/">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2023/02/kjun.webp?quality=90&strip=all&crop=0.52083333333334%2C0%2C98.958333333333%2C100&w=2400" alt="Kjun">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">26. Kjun</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">Murray Hill is a lucky neighborhood for having not just one but two locations of Korean Cajun restaurant Kjun , which expanded with this comparatively larger two-floor space in February. This means more room to enjoy chef Jae Jung’s festive food, like all the kimchi (don’t skip the okra or green tomato ones), sweet-savory blue crab curry, and soothing galbi and grits. The restaurant is currently offering set menus only.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://www.kjun.nyc/">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2026/03/Kotkapura-Royal-Atta-Chicken-1_sized.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C100&w=2400" alt="Ambassadors Clubhouse">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">27. Ambassadors Clubhouse</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">Siblings Jyotin, Karam, and Sunaina Sethi launched this London restaurant group in 2008 with this 8,000 square-foot, two-story restauran t modeled to look like their grandfather’s summer house and the abandoned party mansions of India, which opened in Nomad in February. Under executive chef Karan Mittal, the menu features papads and chaats, chutneys, kebabs, biryani, matka, and karahi dishes that are mostly meats, vegetables, and breads.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://ambassadorsclubhouse.com/newyork/">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2025/10/Seahorse_AlexStaniloff_092325-046-1.jpg?quality=90&strip=all&crop=0%2C0.024402147388969%2C100%2C99.951195705222&w=2400" alt="Seahorse">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">28. Seahorse</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">Seahorse is the splashy seafood brasserie from Mercer Street Hospitality and restaurateur John McDonald, which opened inside the revamped W New York in Union Square back in September 2025. Designed by Rockwell Group, the 125-seat room leans nautical — scallop tiles, midnight-blue banquettes, and a sea-themed mural — while chef John Villa sends out a menu that includes crudo, dover sole, and branzino, among other options, with flourishes like spicy lobster cavatelli, corn ravioli, and even duck a l’orange; a dessert cart and cocktails round it out.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://www.seahorsenyc.com/">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2025/10/86.com_.webp?quality=90&strip=all&crop=0.57291666666666%2C0%2C98.854166666667%2C100&w=2400" alt="The Eighty Six">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">29. The Eighty Six</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">At 86 Bedford Street in the West Village — the storied former home of Chumley’s — The Eighty Six is the latest from Tilman Fertitta, Eugene Remm, and Catch Hospitality Group. The team is also behind Corner Store , the celebrity magnet in Soho. The 35-seat steakhouse, which opened in September 2025, swaps the Frog Club’s froggy decor for velvet banquettes, geometric marble floors, and literary nods from Rockwell Group. Chef Michael Vignola’s menu moves from oysters with gin-celery mignonette and horseradish-snow shrimp to 30-day-aged rib-eyes and a cheesesteak. Cocktails are theatrical — smoked dirty martinis, fat-washed pours, fluffy margaritas.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://ny.eater.com/venue/110696/the-corner-store">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.ny.eater.com/wp-content/uploads/sites/6/2026/01/PRIME-RIB-OF-BEEF-DIAMOND-CUT_GOLDEN-STEER_ALEX-STANILOFF.jpg?quality=90&strip=all&crop=0%2C0.024402147388969%2C100%2C99.951195705222&w=2400" alt="Golden Steer">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">30. Golden Steer</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">Longtime Vegas steakhouse Golden Steer made its New York City debut in January in Greenwich Village in the One Fifth building. The expansion pairs high-end old-school glam with classic American dishes: plentiful steaks and raw bar items, along with bloody mary oyster shooters and cherries jubilee lit on fire, tableside.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://goldensteer.com/pages/new-york">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2026/04/baohaus.webp?quality=90&strip=all&crop=0%2C0.22920759659463%2C100%2C99.541584806811&w=2400" alt="Baohaus">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">31. Baohaus</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">With its hip-hop soundtrack, Baohaus , Eddie Huang’s Taiwanese restaurant, reopened in the East Village after closing during the pandemic in 2020. Look for items like oyster sauce eggplant, mapo tofu, mustard greens, and tuna tataki. The baos will be coming back for lunch soon.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://www.baohaus.nyc/">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+      <div class="card ">
+        
+          <img class="img" src="https://platform.eater.com/wp-content/uploads/sites/2/2026/02/betos.webp?quality=90&strip=all&crop=0%2C16.840958605664%2C100%2C66.318082788671&w=2400" alt="Beto’s Carnitas & Guisados">
+        
+
+        <div class="pad">
+          <div class="row">
+            <p class="name">32. Beto’s Carnitas & Guisados</p>
+            <span class="score">Heat 20</span>
+          </div>
+
+          <p class="tags">
+            NYC
+            
+             · Eater
+          </p>
+
+          
+            <p class="why">NYC pop-up Beto’s Carnitas & Guisados turned into a fast-casual restaurant on the Lower East Side, which opened in February. The stars are in right there in the name: carnitas and other guisados like mushrooms and chicken tinga are paired with flour tortillas or tortas.</p>
+          
+
+          <p class="tip"><strong>Reservations:</strong> Moderate — Book ahead where possible; otherwise aim for off-peak (early/late) and consider bar seating.</p>
+
+          <div class="btns">
+            
+              <a class="btn primary" href="https://www.instagram.com/betoscarnitasyguisados/">Reserve / Details</a>
+            
+
+            
+              
+                
+                  <a class="btn" href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Source: Eater</a>
+                
+              
+            
+          </div>
+        </div>
+      </div>
+      
+    </div>
+
+    <div class="sources">
+      Sources:
+      
+        <a href="https://blog.resy.com/the-hit-list/nyc-restaurants/">Resy Hit List (NYC)</a> · 
+      
+        <a href="https://ny.eater.com/maps/best-new-nyc-restaurants-heatmap">Eater Heatmap (Manhattan)</a>
+      
+    </div>
+  </div>
+</body>
+</html>
